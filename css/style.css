@@ -221,3 +221,47 @@ a:focus-visible, .card:focus-visible { outline: 3px solid var(--gold); outline-o
 .photo-trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 32px 0; }
 .photo-trio img { border-radius: 6px; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
 @media (max-width: 700px) { .photo-trio { grid-template-columns: 1fr; } .photo-trio img { aspect-ratio: auto; } }
+
+/* ---------- Final blog revisions ---------- */
+:root { --aarav: #8a1c2b; --kartheek: #2f6b4f; --tanish: #2d5a8c; }
+.who { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+  color: #fff; padding: 3px 10px; border-radius: 999px; margin-right: 8px; vertical-align: 2px; }
+.who-aarav { background: var(--aarav); }
+.who-kartheek { background: var(--kartheek); }
+.who-tanish { background: var(--tanish); }
+.article p { line-height: 1.75; margin-bottom: 1.4em; }
+
+.pullquote { margin: 40px 0; padding: 6px 0 6px 26px; border-left: 5px solid var(--gold);
+  font-family: var(--serif); font-size: 1.5rem; line-height: 1.35; color: var(--red-deep); font-style: italic; }
+
+.lens { background: #fffaf2; border: 1px solid var(--line); border-top: 4px solid var(--red); border-radius: 6px;
+  padding: 20px 24px 6px; margin: 38px 0; }
+.lens-label { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--red); margin-bottom: 8px; }
+.lens-label::before { content: "\1F30D  "; }
+
+.feed-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 8px 0 28px; }
+.feed-grid div { background: var(--red-deep); color: var(--paper); border-radius: 6px; padding: 16px 18px; }
+.feed-grid strong { display: block; font-family: var(--serif); font-size: 1.3rem; color: #f6d79a; margin-bottom: 4px; }
+.feed-grid span { font-size: 0.97rem; }
+
+.quiz { display: grid; gap: 12px; margin: 10px 0 30px; }
+.quiz details { background: #fffaf2; border: 1px solid var(--line); border-left: 5px solid var(--gold); border-radius: 6px; padding: 14px 18px; }
+.quiz summary { cursor: pointer; font-weight: 700; font-family: var(--serif); font-size: 1.1rem; list-style: none; }
+.quiz summary::-webkit-details-marker { display: none; }
+.quiz summary::after { content: "Tap to reveal"; display: block; font-family: var(--sans, inherit); font-size: 0.8rem; font-weight: 600; color: var(--muted); margin-top: 4px; }
+.quiz details[open] summary::after { content: ""; }
+.quiz details p { margin: 10px 0 0; }
+.myth { color: #b3261e; } .fact { color: var(--kartheek); }
+
+.author-box { display: flex; gap: 18px; align-items: center; background: var(--red-deep); color: var(--paper);
+  border-radius: 8px; padding: 20px 22px; margin: 46px 0 10px; }
+.author-box p { margin: 6px 0 0; font-size: 0.97rem; line-height: 1.55; }
+.author-box .who { background: var(--gold); color: var(--red-deep); }
+.monogram { flex: 0 0 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; background: var(--paper);
+  color: var(--red-deep); font-family: var(--serif); font-weight: 700; font-size: 1.4rem; border: 3px solid var(--gold); }
+.journal-intro { max-width: 820px; margin: 0 auto; padding: 0 20px; }
+.section-lead { max-width: 70ch; color: var(--ink); margin: -4px 0 24px; }
+#aarav h2 { border-left: 8px solid var(--aarav); padding-left: 14px; }
+#kartheek h2 { border-left: 8px solid var(--kartheek); padding-left: 14px; }
+#tanish h2 { border-left: 8px solid var(--tanish); padding-left: 14px; }
+@media (max-width: 700px) { .feed-grid { grid-template-columns: 1fr; } .pullquote { font-size: 1.25rem; } }
